@@ -68,7 +68,7 @@ dependencies {
     implementation("com.sun.xml.bind:jaxb-impl:2.3.0")
     implementation("xerces:xercesImpl:2.12.0")
 
-    implementation("com.alibaba:fastjson:1.1.46.android")
+    implementation("com.alibaba:fastjson:1.2.84")
     implementation("com.thoughtworks.smart-assistant:nuisdk:0.1.0")
 
     // picovoice
